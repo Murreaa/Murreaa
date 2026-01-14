@@ -1,6 +1,7 @@
 # 💫 About Me
 
 Hi! I’m **Muhammet**
+
 Software Developer
 
 Huge **cat** person 🐱
@@ -35,21 +36,7 @@ Huge **cat** person 🐱
 ![.NET](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge\&logo=.net\&logoColor=white)
 ![Adobe Photoshop](https://img.shields.io/badge/Photoshop-%2331A8FF.svg?style=for-the-badge\&logo=adobephotoshop\&logoColor=white)
 ![Adobe After Effects](https://img.shields.io/badge/After%20Effects-9999FF.svg?style=for-the-badge\&logo=Adobe%20After%20Effects\&logoColor=white)
-
----
-
-## 📊 GitHub Stats
-
-![](https://github-readme-stats.vercel.app/api?username=Murreaa\&theme=radical\&hide_border=false)
-![](https://github-readme-streak-stats.herokuapp.com/?user=Murreaa\&theme=radical\&hide_border=false)
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Murreaa\&theme=radical\&hide_border=false\&layout=compact)
-
----
-
-## ✨ Quote
-
-![](https://quotes-github-readme.vercel.app/api?type=horizontal\&theme=radical)
-
+![Excel](https://img.shields.io/badge/Excel-18844B.svg?style=for-the-badge\&logo=Excel\&logoColor=white)
 ---
 
 ## 🐾 Random but Important
